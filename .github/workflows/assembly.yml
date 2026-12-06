@@ -214,6 +214,7 @@ jobs:
 
       - name: Deploy car
         run: |
+          exit 1
           echo "Deploying car to production"
           cat build/car.txt
 
